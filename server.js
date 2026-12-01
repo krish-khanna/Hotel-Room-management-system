@@ -2,7 +2,7 @@ require('dotenv').config();
 
 const express = require('express');
 const mongoose = require('mongoose');
-const bookingRoutes = require('./Routes/bookingRoutes');
+const bookingRoutes = require('./routes/bookingRoutes');
 
 const app = express();
 
